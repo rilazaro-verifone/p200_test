@@ -1,0 +1,16 @@
+PPTeste v.2.2.1.21 (c) 3ia.com
+Inicio do teste: 19/05/2021 18:32:52
+Serial COM9 aberta com sucesso
+[APROVADO]  Pinpad conectado
+[APROVADO]  VERIFONE P200;256MB         C FW:31340800           @ APP:002.54 200821 IP:2.12
+[REPROVADO] Modelo de pinpad desconhecido
+[REPROVADO] Número de série do pinpad difere do informado (527726518)
+[APROVADO]  Tabela de aplicações carregada com sucesso
+[APROVADO]  Chip lido com sucesso
+[APROVADO]  Aplicação selecionada: Credit          
+[APROVADO]  PAN: 4133
+[APROVADO]  Sensor de presença do cartão funcionando corretamente
+[REPROVADO] Cartão lido não é magnético
+[APROVADO]  Display do pinpad funcionando corretamente
+[APROVADO]  Comunicação com o pinpad encerrada
+**** TESTE DETECTOU PROBLEMAS. Verifique as mensagens acima ****

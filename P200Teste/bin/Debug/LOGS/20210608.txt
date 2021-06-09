@@ -1,0 +1,177 @@
+VERIFONE P200 TESTE
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] VERIFONE            P200;256MB         C31011100           @2.12002.50f210310   
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.50f210310   
+[REPROVADO] S/N - Digitado:  - Lido do PP: 275-003-523
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] VERIFONE            P200;256MB         C31011100           @2.12002.50f210310   
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.50f210310   
+[APROVADO] S/N: 275-003-523
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (1) foi digitado
+[APROVADO] Cartão CT inserido
+[REPROVADO] Cartão CT não responde
+[APROVADO] Cartão CT removido
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] VERIFONE            P200;256MB         C31011100           @2.12002.50f210310   
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[REPROVADO] APP: 002.50f210310    INVALIDA
+[REPROVADO] S/N - Digitado:  - Lido do PP: 275-003-523
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[REPROVADO] APP: 002.50f210310    INVALIDA - APP Esperada: 002.50f210311
+[REPROVADO] S/N - Digitado:  - Lido do PP: 275-003-523
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[REPROVADO] Fabricante: VERIFONE             INVALIDO - Fabricante Esperado: VERIFONE           1
+[REPROVADO] Modelo: P200;256MB         C INVALIDO - Modelo Esperado: P200;256MB         2
+[REPROVADO] Firmware: 31011100           @ INVALIDO - Firmware Esperado: 31011100           3
+[REPROVADO] Spec ABECS: 2.12 INVALIDA - Spec ABECS Esperada: 2.14
+[REPROVADO] APP: 002.50f210310    INVALIDA - APP Esperada: 002.50f210315
+[REPROVADO] S/N - Digitado:  - Lido do PP: 275-003-523
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.50f210310   
+[APROVADO] S/N: 275-003-523
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[REPROVADO] Número digitado: () - apresentado no PP: (8)
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.50f210310   
+[APROVADO] S/N: 275-003-523
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (2) foi digitado
+[APROVADO] Cartão CT inserido
+[APROVADO] Cartão CT removido
+[APROVADO] Cartão Magnético lido
+[APROVADO] Cartão CTLS aproximado
+PIN-Pad APROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31011100           @
+[REPROVADO] Spec ABECS: 2.12 INVALIDA - Spec ABECS Esperada: 2.13
+[APROVADO] APP: 002.50f210310   
+[APROVADO] S/N: 275-003-523
+[APROVADO] 1234567890 e ENTER digitados
+[REPROVADO] BACKSPACE
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (9) foi digitado
+[APROVADO] Cartão CT inserido
+[APROVADO] Cartão CT removido
+[APROVADO] Cartão Magnético lido
+[APROVADO] Cartão CTLS aproximado
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31011100           @
+[REPROVADO] Spec ABECS: 2.12 INVALIDA - Spec ABECS Esperada: 2.13
+[APROVADO] APP: 002.50f210310   
+[APROVADO] S/N: 275-003-523
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (5) foi digitado
+[APROVADO] Cartão CT inserido
+[APROVADO] Cartão CT removido
+[APROVADO] Cartão Magnético lido
+[APROVADO] Cartão CTLS aproximado
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.50f210310   
+[APROVADO] S/N: 275-003-523
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (9) foi digitado
+[APROVADO] Cartão CT inserido
+[APROVADO] Cartão CT removido
+[APROVADO] Cartão Magnético lido
+[APROVADO] Cartão CTLS aproximado
+PIN-Pad APROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[REPROVADO] APP: 002.50f210310    INVALIDA - APP Esperada: 002.50f210311
+[APROVADO] S/N: 275-003-523
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (2) foi digitado
+[APROVADO] Cartão CT inserido
+[APROVADO] Cartão CT removido
+[APROVADO] Cartão Magnético lido
+[APROVADO] Cartão CTLS aproximado
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[REPROVADO] Fabricante: VERIFONE             INVALIDO - Fabricante Esperado: VERIFONE           1
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.50f210310   
+[APROVADO] S/N: 275-003-523
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (2) foi digitado
+[APROVADO] Cartão CT inserido
+[APROVADO] Cartão CT removido
+[APROVADO] Cartão Magnético lido
+[APROVADO] Cartão CTLS aproximado
+PIN-Pad REPROVADO!

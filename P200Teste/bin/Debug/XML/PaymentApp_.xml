@@ -1,0 +1,31 @@
+<?xml version="1.0" standalone="yes"?>
+<PaymentApp>
+  <xs:schema id="PaymentApp" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="PaymentApp" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="AcquirerID" type="xs:string" minOccurs="0" />
+                <xs:element name="RecIndex" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table>
+    <AcquirerID>Cat001</AcquirerID>
+    <RecIndex>PaymentApp 1</RecIndex>
+  </Table>
+  <Table>
+    <AcquirerID>Cat002</AcquirerID>
+    <RecIndex>PaymentApp 2</RecIndex>
+  </Table>
+  <Table>
+    <AcquirerID>Cat003</AcquirerID>
+    <RecIndex>PaymentApp 3</RecIndex>
+  </Table>
+</PaymentApp>

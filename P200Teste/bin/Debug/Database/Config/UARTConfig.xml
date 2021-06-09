@@ -1,0 +1,10 @@
+<?xml version="1.0" standalone="yes"?>
+<configSet>
+  <ConfigTab>
+    <COM>AUTO</COM>
+    <BaudRate>19200</BaudRate>
+    <DataBits>8</DataBits>
+    <Parity>NENHUMA</Parity>
+    <StopBits>1</StopBits>
+  </ConfigTab>
+</configSet>

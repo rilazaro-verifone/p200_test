@@ -1,0 +1,10 @@
+<?xml version="1.0" standalone="yes"?>
+<PPVersionSet>
+  <PPVersionTab>
+    <Vendor>VERIFONE            </Vendor>
+    <Model>P200;256MB         C</Model>
+    <Firmware>31011100           @</Firmware>
+    <specABECS>2.12</specABECS>
+    <appVersion>002.50f210310</appVersion>
+  </PPVersionTab>
+</PPVersionSet>

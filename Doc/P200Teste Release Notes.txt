@@ -1,0 +1,15 @@
+P200Teste Release Notes
+=======================
+
+v1.0.0.0 - 20210528
+- versão inicial
+
+v1.0.0.1 - 20210604
+- Correção no armazenamento do log de execuções. 
+  O log era apagado sempre que a opção "Iniciar Teste" da tela inicial era selecionada.
+
+v1.0.0.2 - 20210607
+- Alteração para aceitar as versões de APP: 002.50f210310 e 002.50c200506.
+
+v1.0.0.3 - 20210608
+- Implementada configuração das versões esperadas no P200.
