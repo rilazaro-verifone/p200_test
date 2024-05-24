@@ -16,3 +16,23 @@ C:\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\P200Teste.exe
 C:\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\P200Teste.pdb
 C:\My Projects\CSharp\P200Teste\P200Teste\bin\Debug\P200Teste.pdb
 C:\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\XMLData.SN.resources
+C:\Bitbucket\p200_test\P200Teste\bin\Debug\P200Teste.exe.config
+C:\Bitbucket\p200_test\P200Teste\bin\Debug\P200Teste.exe
+C:\Bitbucket\p200_test\P200Teste\bin\Debug\P200Teste.pdb
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\XMLData.About.resources
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\XMLData.ABECS_BCCommand.resources
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\XMLData.ABECS_BCCreation.resources
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\XMLData.ABECS_BCInit.resources
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\XMLData.InitCreation.resources
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\XMLData.mainFrm.resources
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\XMLData.uartConfigForm.resources
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\XMLData.testWindow.resources
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\XMLData.newNameForm.resources
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\XMLData.openNameForm.resources
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\XMLData.PPVerConfig.resources
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\P200Teste.Properties.Resources.resources
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\XMLData.SN.resources
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\P200Teste.csproj.GenerateResource.cache
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\P200Teste.csproj.CoreCompileInputs.cache
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\P200Teste.exe
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\P200Teste.pdb
