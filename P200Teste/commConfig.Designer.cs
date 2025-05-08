@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(uartConfigForm));
             this.label1 = new System.Windows.Forms.Label();
             this.comboBaud = new System.Windows.Forms.ComboBox();
             this.comboDBits = new System.Windows.Forms.ComboBox();
@@ -205,6 +206,7 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.comboBaud);
             this.Controls.Add(this.label1);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "uartConfigForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Configuração da Comunicação";

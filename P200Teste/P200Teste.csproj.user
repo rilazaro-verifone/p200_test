@@ -11,9 +11,9 @@
     <VerifyUploadedFiles>false</VerifyUploadedFiles>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
-    <StartWorkingDirectory>C:\My Projects\CSharp\P200Teste\P200Teste\bin\Debug\</StartWorkingDirectory>
+    <StartWorkingDirectory>C:\Bitbucket\p200_test\P200Teste\bin\Release\</StartWorkingDirectory>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
-    <StartWorkingDirectory>C:\My Projects\CSharp\P200Teste\P200Teste\bin\Debug\</StartWorkingDirectory>
+    <StartWorkingDirectory>C:\Bitbucket\p200_test\P200Teste\bin\Debug\</StartWorkingDirectory>
   </PropertyGroup>
 </Project>

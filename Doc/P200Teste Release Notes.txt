@@ -16,3 +16,7 @@ v1.0.0.3 - 20210608
 
 v1.0.0.4 - 20240524
 - Atualização dos logos da Verifone.
+
+v1.0.1.0 - 20250508
+- Suporte à configuração de múltiplas versões esperadas no P200.
+

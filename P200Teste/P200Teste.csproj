@@ -82,6 +82,7 @@
     <Compile Include="ABECS_BCInit.Designer.cs">
       <DependentUpon>ABECS_BCInit.cs</DependentUpon>
     </Compile>
+    <Compile Include="Bussines\Versions.cs" />
     <Compile Include="DAL\XMLCategory.cs" />
     <Compile Include="ABECS_BCCreation.cs">
       <SubType>Form</SubType>
@@ -89,6 +90,7 @@
     <Compile Include="ABECS_BCCreation.Designer.cs">
       <DependentUpon>ABECS_BCCreation.cs</DependentUpon>
     </Compile>
+    <Compile Include="DAL\XMLVersions.cs" />
     <Compile Include="InitCreation.cs">
       <SubType>Form</SubType>
     </Compile>

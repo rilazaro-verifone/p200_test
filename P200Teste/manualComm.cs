@@ -400,85 +400,102 @@ namespace XMLData
 
                 textBox1.Text += "\r\n[APROVADO] ";
                 textBox1.Text += response.Substring(9, 80);
-                
-                //textBox1.Text += "\r\n[APROVADO] ";
-                //textBox1.Text += "Fabricante: ";
-                //textBox1.Text += response.Substring(9, 20);
-                //textBox1.Text += "\r\n[APROVADO] ";
-                //textBox1.Text += "Modelo: ";
-                //textBox1.Text += response.Substring(29, 20);
-                //textBox1.Text += "\r\n[APROVADO] ";
-                //textBox1.Text += "Firmware: ";
-                //textBox1.Text += response.Substring(49, 20);
-                //textBox1.Text += "\r\n[APROVADO] ";
-                //textBox1.Text += "Spec ABECS: ";
-                //textBox1.Text += response.Substring(69, 4);
 
-                //LogFile.WriteLine("[APROVADO] " + response.Substring(9, 80));
-                //LogFile.WriteLine("[APROVADO] " + "Fabricante: " + response.Substring(9, 20));
-                //LogFile.WriteLine("[APROVADO] " + "Modelo: " + response.Substring(29, 20));
-                //LogFile.WriteLine("[APROVADO] " + "Firmware: " + response.Substring(49, 20));
-                //LogFile.WriteLine("[APROVADO] " + "Spec ABECS: " + response.Substring(69, 4));
+                string GINVendor = response.Substring(9, 20);
+                string GINModel = response.Substring(29, 20);
+                string GINFirmware = response.Substring(49, 20);
+                string GINspecABECS = response.Substring(69, 4);
+                string GINappVersion = response.Substring(73, 13);
 
-                if (response.Substring(9, 20).Equals(PPVerObj.Vendor))
+                int matchesCount = 0;
+                int higherCount = 0;
+                int higherCountIndex = 0;
+
+
+                // Counts the field matches for each Version record and takes the higher one
+                for (int i = 0; i < PPVerObj.versionsCount; i++)
                 {
-                    textBox1.Text += "\r\n[APROVADO] Fabricante: " + response.Substring(9, 20);
-                    LogFile.WriteLine("[APROVADO] Fabricante: " + response.Substring(9, 20));
+                    matchesCount = 0;
+
+                    if (GINVendor.Equals(PPVerObj.Vendor[i])) matchesCount++;
+                    if (GINModel.Equals(PPVerObj.Model[i])) matchesCount++;
+                    if (GINFirmware.Equals(PPVerObj.Firmware[i])) matchesCount++;
+                    if (GINspecABECS.Equals(PPVerObj.specABECS[i])) matchesCount++;
+                    if (GINappVersion.Equals(PPVerObj.appVersion[i])) matchesCount++;
+
+                    if (matchesCount == 5) // Maximum
+                    {
+                        higherCountIndex = i;
+                        break;
+                    }
+                    else
+                    {
+                        if (matchesCount > higherCount)
+                        {
+                            higherCount = matchesCount;
+                            higherCountIndex = i;
+                        }
+                    }
+                }
+
+                if (GINVendor.Equals(PPVerObj.Vendor[higherCountIndex]))
+                {
+                    textBox1.Text += "\r\n[APROVADO] Fabricante: " + GINVendor;
+                    LogFile.WriteLine("[APROVADO] Fabricante: " + GINVendor);
                 }
                 else
                 {
                     success = false;
-                    textBox1.Text += "\r\n[REPROVADO] Fabricante: " + response.Substring(9, 20) + " INVALIDO - Fabricante Esperado: " + PPVerObj.Vendor;
-                    LogFile.WriteLine("[REPROVADO] Fabricante: " + response.Substring(9, 20) + " INVALIDO - Fabricante Esperado: " + PPVerObj.Vendor);
+                    textBox1.Text += "\r\n[REPROVADO] Fabricante: " + GINVendor + " INVALIDO - Fabricante Esperado: " + PPVerObj.Vendor[higherCountIndex];
+                    LogFile.WriteLine("[REPROVADO] Fabricante: " + GINVendor + " INVALIDO - Fabricante Esperado: " + PPVerObj.Vendor[higherCountIndex]);
                 }
 
-                if (response.Substring(29, 20).Equals(PPVerObj.Model))
+                if (GINModel.Equals(PPVerObj.Model[higherCountIndex]))
                 {
-                    textBox1.Text += "\r\n[APROVADO] Modelo: " + response.Substring(29, 20);
-                    LogFile.WriteLine("[APROVADO] Modelo: " + response.Substring(29, 20));
+                    textBox1.Text += "\r\n[APROVADO] Modelo: " + GINModel;
+                    LogFile.WriteLine("[APROVADO] Modelo: " + GINModel);
                 }
                 else
                 {
                     success = false;
-                    textBox1.Text += "\r\n[REPROVADO] Modelo: " + response.Substring(29, 20) + " INVALIDO - Modelo Esperado: " + PPVerObj.Model;
-                    LogFile.WriteLine("[REPROVADO] Modelo: " + response.Substring(29, 20) + " INVALIDO - Modelo Esperado: " + PPVerObj.Model);
+                    textBox1.Text += "\r\n[REPROVADO] Modelo: " + GINModel + " INVALIDO - Modelo Esperado: " + PPVerObj.Model[higherCountIndex];
+                    LogFile.WriteLine("[REPROVADO] Modelo: " + GINModel + " INVALIDO - Modelo Esperado: " + PPVerObj.Model[higherCountIndex]);
                 }
 
-                if (response.Substring(49, 20).Equals(PPVerObj.Firmware))
+                if (GINFirmware.Equals(PPVerObj.Firmware[higherCountIndex]))
                 {
-                    textBox1.Text += "\r\n[APROVADO] Firmware: " + response.Substring(49, 20);
-                    LogFile.WriteLine("[APROVADO] Firmware: " + response.Substring(49, 20));
+                    textBox1.Text += "\r\n[APROVADO] Firmware: " + GINFirmware;
+                    LogFile.WriteLine("[APROVADO] Firmware: " + GINFirmware);
                 }
                 else
                 {
                     success = false;
-                    textBox1.Text += "\r\n[REPROVADO] Firmware: " + response.Substring(49, 20) + " INVALIDO - Firmware Esperado: " + PPVerObj.Firmware;
-                    LogFile.WriteLine("[REPROVADO] Firmware: " + response.Substring(49, 20) + " INVALIDO - Firmware Esperado: " + PPVerObj.Firmware);
+                    textBox1.Text += "\r\n[REPROVADO] Firmware: " + GINFirmware + " INVALIDO - Firmware Esperado: " + PPVerObj.Firmware[higherCountIndex];
+                    LogFile.WriteLine("[REPROVADO] Firmware: " + GINFirmware + " INVALIDO - Firmware Esperado: " + PPVerObj.Firmware[higherCountIndex]);
                 }
 
-                if (response.Substring(69, 4).Equals(PPVerObj.specABECS))
+                if (GINspecABECS.Equals(PPVerObj.specABECS[higherCountIndex]))
                 {
-                    textBox1.Text += "\r\n[APROVADO] Spec ABECS: " + response.Substring(69, 4);
-                    LogFile.WriteLine("[APROVADO] Spec ABECS: " + response.Substring(69, 4));
+                    textBox1.Text += "\r\n[APROVADO] Spec ABECS: " + GINspecABECS;
+                    LogFile.WriteLine("[APROVADO] Spec ABECS: " + GINspecABECS);
                 }
                 else
                 {
                     success = false;
-                    textBox1.Text += "\r\n[REPROVADO] Spec ABECS: " + response.Substring(69, 4) + " INVALIDA - Spec ABECS Esperada: " + PPVerObj.specABECS;
-                    LogFile.WriteLine("[REPROVADO] Spec ABECS: " + response.Substring(69, 4) + " INVALIDA - Spec ABECS Esperada: " + PPVerObj.specABECS);
+                    textBox1.Text += "\r\n[REPROVADO] Spec ABECS: " + GINspecABECS + " INVALIDA - Spec ABECS Esperada: " + PPVerObj.specABECS[higherCountIndex];
+                    LogFile.WriteLine("[REPROVADO] Spec ABECS: " + GINspecABECS + " INVALIDA - Spec ABECS Esperada: " + PPVerObj.specABECS[higherCountIndex]);
                 }
 
-                //if (response.Substring(73, 13).Equals("002.50f210310") || response.Substring(73, 13).Equals("002.50c200506"))
-                if (response.Substring(73, 13).Equals(PPVerObj.appVersion))
+                if (GINappVersion.Equals(PPVerObj.appVersion[higherCountIndex]))
                 {
-                    textBox1.Text += "\r\n[APROVADO] APP: " + response.Substring(73, 16);
-                    LogFile.WriteLine("[APROVADO] APP: " + response.Substring(73, 16));
+                    textBox1.Text += "\r\n[APROVADO] APP: " + GINappVersion;
+                    LogFile.WriteLine("[APROVADO] APP: " + GINappVersion);
                 }
                 else
                 {
                     success = false;
-                    textBox1.Text += "\r\n[REPROVADO] APP: " + response.Substring(73, 16) + " INVALIDA - APP Esperada: " + PPVerObj.appVersion;
-                    LogFile.WriteLine("[REPROVADO] APP: " + response.Substring(73, 16) + " INVALIDA - APP Esperada: " + PPVerObj.appVersion);
+                    textBox1.Text += "\r\n[REPROVADO] APP: " + GINappVersion + " INVALIDA - APP Esperada: " + PPVerObj.appVersion[higherCountIndex];
+                    LogFile.WriteLine("[REPROVADO] APP: " + GINappVersion + " INVALIDA - APP Esperada: " + PPVerObj.appVersion[higherCountIndex]);
                 }
             }
             else

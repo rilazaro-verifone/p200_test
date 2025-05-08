@@ -7,7 +7,7 @@ namespace XMLData
     class Constants
     {
         public const string ConfigFileName = "UARTConfig.xml";
-        public const string PPVersionName = "PPVersion.xml";
+        public const string PPVersionName = "Versions.xml";
         public const string ManCmdFileName = "manualCommands.xml";
         public const string CommandIDsFileName = "CommandIDs.xml";
         public const string FieldsFileName = "Fields.xml";

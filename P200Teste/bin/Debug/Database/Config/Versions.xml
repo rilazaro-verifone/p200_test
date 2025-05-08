@@ -1,0 +1,39 @@
+<?xml version="1.0" standalone="yes"?>
+<Versions>
+  <xs:schema id="Versions" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="Versions" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:string" minOccurs="0" />
+                <xs:element name="Fabricante" type="xs:string" minOccurs="0" />
+                <xs:element name="Modelo" type="xs:string" minOccurs="0" />
+                <xs:element name="Firmware" type="xs:string" minOccurs="0" />
+                <xs:element name="EspecABECS" type="xs:string" minOccurs="0" />
+                <xs:element name="VersaoApp" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table>
+    <Id>1</Id>
+    <Fabricante>VERIFONE            </Fabricante>
+    <Modelo>P200;256MB         C</Modelo>
+    <Firmware>31011100           @</Firmware>
+    <EspecABECS>2.12</EspecABECS>
+    <VersaoApp>002.50f210310</VersaoApp>
+  </Table>
+  <Table>
+    <Id>2</Id>
+    <Fabricante>VERIFONE            </Fabricante>
+    <Modelo>P200;256MB         C</Modelo>
+    <Firmware>31342200           @</Firmware>
+    <EspecABECS>2.12</EspecABECS>
+    <VersaoApp>002.57 211020</VersaoApp>
+  </Table>
+</Versions>

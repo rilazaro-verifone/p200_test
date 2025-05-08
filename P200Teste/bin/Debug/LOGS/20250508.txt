@@ -1,0 +1,58 @@
+============================================================
+[APROVADO] PIN - Pad connectado
+[REPROVADO] Fabricante: VERIFONE             INVALIDO - Fabricante Esperado: VERIFONE
+[APROVADO] Modelo: P200;256MB         C
+[REPROVADO] Firmware: 31342200           @ INVALIDO - Firmware Esperado: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[REPROVADO] APP: 002.57 211020    INVALIDA - APP Esperada: 002.50f210310
+[REPROVADO] S/N - Digitado: 111-111-111 - Lido do PP: 275-003-531
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[REPROVADO] Número digitado: () - apresentado no PP: (4)
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[REPROVADO] Fabricante: VERIFONE             INVALIDO - Fabricante Esperado: VERIFONE
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31342200           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.57 211020
+[REPROVADO] S/N - Digitado: 111-111-111 - Lido do PP: 275-003-531
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (8) foi digitado
+[APROVADO] Cartão CT inserido
+[APROVADO] Cartão CT removido
+[APROVADO] Cartão Magnético lido
+[APROVADO] Cartão CTLS aproximado
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[REPROVADO] Fabricante: VERIFONE             INVALIDO - Fabricante Esperado: VERIFONE
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31342200           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.57 211020
+[REPROVADO] S/N - Digitado:  - Lido do PP: 275-003-531
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31342200           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.57 211020
+[APROVADO] S/N: 275-003-531
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (9) foi digitado
+[APROVADO] Cartão CT inserido
+[APROVADO] Cartão CT removido
+[APROVADO] Cartão Magnético lido
+[APROVADO] Cartão CTLS aproximado
+PIN-Pad APROVADO!

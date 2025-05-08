@@ -36,3 +36,4 @@ C:\Bitbucket\p200_test\P200Teste\obj\Debug\P200Teste.csproj.GenerateResource.cac
 C:\Bitbucket\p200_test\P200Teste\obj\Debug\P200Teste.csproj.CoreCompileInputs.cache
 C:\Bitbucket\p200_test\P200Teste\obj\Debug\P200Teste.exe
 C:\Bitbucket\p200_test\P200Teste\obj\Debug\P200Teste.pdb
+C:\Bitbucket\p200_test\P200Teste\obj\Debug\P200Teste.csproj.AssemblyReference.cache

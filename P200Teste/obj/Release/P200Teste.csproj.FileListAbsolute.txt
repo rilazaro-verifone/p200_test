@@ -20,7 +20,6 @@ C:\My Projects\CSharp\P200Teste\P200Teste\obj\Release\XMLData.PPVerConfig.resour
 C:\Bitbucket\p200_test\P200Teste\bin\Release\P200Teste.exe.config
 C:\Bitbucket\p200_test\P200Teste\bin\Release\P200Teste.exe
 C:\Bitbucket\p200_test\P200Teste\bin\Release\P200Teste.pdb
-C:\Bitbucket\p200_test\P200Teste\obj\Release\P200Teste.csproj.AssemblyReference.cache
 C:\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.About.resources
 C:\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.ABECS_BCCommand.resources
 C:\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.ABECS_BCCreation.resources
