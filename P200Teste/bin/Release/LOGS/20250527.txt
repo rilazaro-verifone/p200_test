@@ -1,0 +1,70 @@
+VERIFONE P200 TESTE
+============================================================
+[APROVADO] PIN - Pad connectado
+[REPROVADO] Fabricante: Verifone             INVALIDO - Fabricante Esperado: VERIFONE            
+[REPROVADO] Modelo: P630-A             C INVALIDO - Modelo Esperado: P200;256MB         C
+[REPROVADO] Firmware: 10                   INVALIDO - Firmware Esperado: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[REPROVADO] APP: 1.01 250523   INVALIDA - APP Esperada: 002.50f210310
+[APROVADO] S/N: 399-001-410
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[REPROVADO] Fabricante: Verifone             INVALIDO - Fabricante Esperado: VERIFONE            
+[REPROVADO] Modelo: P630-A             C INVALIDO - Modelo Esperado: P200;256MB         C
+[REPROVADO] Firmware: 10                   INVALIDO - Firmware Esperado: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[REPROVADO] APP: 1.01 250523   INVALIDA - APP Esperada: 002.50f210310
+[APROVADO] S/N: 399-001-410
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[REPROVADO] Fabricante: Verifone             INVALIDO - Fabricante Esperado: VERIFONE            
+[REPROVADO] Modelo: P630-A             C INVALIDO - Modelo Esperado: P200;256MB         C
+[REPROVADO] Firmware: 10                   INVALIDO - Firmware Esperado: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[REPROVADO] APP: 1.01 250527   INVALIDA - APP Esperada: 002.50f210310
+[APROVADO] S/N: 399-001-410
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[REPROVADO] Fabricante: Verifone             INVALIDO - Fabricante Esperado: VERIFONE            
+[REPROVADO] Modelo: P630-A             C INVALIDO - Modelo Esperado: P200;256MB         C
+[REPROVADO] Firmware: 10                   INVALIDO - Firmware Esperado: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[REPROVADO] APP: 1.01 250527   INVALIDA - APP Esperada: 002.50f210310
+[APROVADO] S/N: 399-001-410
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[REPROVADO] Fabricante: Verifone             INVALIDO - Fabricante Esperado: VERIFONE            
+[REPROVADO] Modelo: P630-A             C INVALIDO - Modelo Esperado: P200;256MB         C
+[REPROVADO] Firmware: 10                   INVALIDO - Firmware Esperado: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[REPROVADO] APP: 1.01 250527   INVALIDA - APP Esperada: 002.50f210310
+[APROVADO] S/N: 399-001-410
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[REPROVADO] Fabricante: Verifone             INVALIDO - Fabricante Esperado: VERIFONE            
+[REPROVADO] Modelo: P630-A             C INVALIDO - Modelo Esperado: P200;256MB         C
+[REPROVADO] Firmware: 10                   INVALIDO - Firmware Esperado: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[REPROVADO] APP: 1.01 250527   INVALIDA - APP Esperada: 002.50f210310
+[APROVADO] S/N: 399-001-410
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!

@@ -38,6 +38,7 @@
             this.ajudaToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.button1 = new System.Windows.Forms.Button();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.chavesEsperadasToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -58,7 +59,7 @@
             // comandosManuaisToolStripMenuItem
             // 
             this.comandosManuaisToolStripMenuItem.Name = "comandosManuaisToolStripMenuItem";
-            this.comandosManuaisToolStripMenuItem.Size = new System.Drawing.Size(80, 20);
+            this.comandosManuaisToolStripMenuItem.Size = new System.Drawing.Size(81, 20);
             this.comandosManuaisToolStripMenuItem.Text = "Iniciar Teste";
             this.comandosManuaisToolStripMenuItem.Click += new System.EventHandler(this.comandosManuaisToolStripMenuItem_Click);
             // 
@@ -67,7 +68,8 @@
             this.ajudaToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.comunicaçãoToolStripMenuItem,
             this.toolStripSeparator2,
-            this.versõesDoP200ToolStripMenuItem});
+            this.versõesDoP200ToolStripMenuItem,
+            this.chavesEsperadasToolStripMenuItem});
             this.ajudaToolStripMenuItem.Name = "ajudaToolStripMenuItem";
             this.ajudaToolStripMenuItem.Size = new System.Drawing.Size(91, 20);
             this.ajudaToolStripMenuItem.Text = "Configuração";
@@ -75,19 +77,19 @@
             // comunicaçãoToolStripMenuItem
             // 
             this.comunicaçãoToolStripMenuItem.Name = "comunicaçãoToolStripMenuItem";
-            this.comunicaçãoToolStripMenuItem.Size = new System.Drawing.Size(158, 22);
+            this.comunicaçãoToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.comunicaçãoToolStripMenuItem.Text = "Comunicação";
             this.comunicaçãoToolStripMenuItem.Click += new System.EventHandler(this.comunicaçãoToolStripMenuItem_Click);
             // 
             // toolStripSeparator2
             // 
             this.toolStripSeparator2.Name = "toolStripSeparator2";
-            this.toolStripSeparator2.Size = new System.Drawing.Size(155, 6);
+            this.toolStripSeparator2.Size = new System.Drawing.Size(177, 6);
             // 
             // versõesDoP200ToolStripMenuItem
             // 
             this.versõesDoP200ToolStripMenuItem.Name = "versõesDoP200ToolStripMenuItem";
-            this.versõesDoP200ToolStripMenuItem.Size = new System.Drawing.Size(158, 22);
+            this.versõesDoP200ToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.versõesDoP200ToolStripMenuItem.Text = "Versões do P200";
             this.versõesDoP200ToolStripMenuItem.Click += new System.EventHandler(this.versõesDoP200ToolStripMenuItem_Click);
             // 
@@ -117,6 +119,13 @@
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 2;
             this.pictureBox1.TabStop = false;
+            // 
+            // chavesEsperadasToolStripMenuItem
+            // 
+            this.chavesEsperadasToolStripMenuItem.Name = "chavesEsperadasToolStripMenuItem";
+            this.chavesEsperadasToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.chavesEsperadasToolStripMenuItem.Text = "Chaves Esperadas";
+            this.chavesEsperadasToolStripMenuItem.Click += new System.EventHandler(this.chavesEsperadasToolStripMenuItem_Click);
             // 
             // mainFrm
             // 
@@ -149,5 +158,6 @@
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator2;
         private System.Windows.Forms.ToolStripMenuItem versõesDoP200ToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem chavesEsperadasToolStripMenuItem;
     }
 }

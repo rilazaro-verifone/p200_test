@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="12.0">
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
@@ -10,7 +10,7 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>P200Teste</RootNamespace>
     <AssemblyName>P200Teste</AssemblyName>
-    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
     <FileUpgradeFlags>
     </FileUpgradeFlags>
     <UpgradeBackupLocation>
@@ -67,7 +67,7 @@
     <Compile Include="About.Designer.cs">
       <DependentUpon>About.cs</DependentUpon>
     </Compile>
-    <Compile Include="Bussines\Category.cs" />
+    <Compile Include="Bussines\Keys.cs" />
     <Compile Include="CommTimer.cs" />
     <Compile Include="Constants.cs" />
     <Compile Include="ABECS_BCCommand.cs">
@@ -83,19 +83,25 @@
       <DependentUpon>ABECS_BCInit.cs</DependentUpon>
     </Compile>
     <Compile Include="Bussines\Versions.cs" />
-    <Compile Include="DAL\XMLCategory.cs" />
     <Compile Include="ABECS_BCCreation.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="ABECS_BCCreation.Designer.cs">
       <DependentUpon>ABECS_BCCreation.cs</DependentUpon>
     </Compile>
+    <Compile Include="DAL\XMLKeys.cs" />
     <Compile Include="DAL\XMLVersions.cs" />
     <Compile Include="InitCreation.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="InitCreation.Designer.cs">
       <DependentUpon>InitCreation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="keysExpected.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="keysExpected.Designer.cs">
+      <DependentUpon>keysExpected.cs</DependentUpon>
     </Compile>
     <Compile Include="main.cs">
       <SubType>Form</SubType>
@@ -127,6 +133,7 @@
     <Compile Include="openNameForm.designer.cs">
       <DependentUpon>openNameForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="PPKeys.cs" />
     <Compile Include="PPVerConfig.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -158,6 +165,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="InitCreation.resx">
       <DependentUpon>InitCreation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="keysExpected.resx">
+      <DependentUpon>keysExpected.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="main.resx">
       <DependentUpon>main.cs</DependentUpon>

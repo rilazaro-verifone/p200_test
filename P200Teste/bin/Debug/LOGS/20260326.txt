@@ -1,0 +1,55 @@
+VERIFONE P200 TESTE
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[REPROVADO] Firmware: 31345700           @ INVALIDO - Firmware Esperado: 31011100           @
+[APROVADO] Spec ABECS: 2.12
+[REPROVADO] APP: 002.62 251210 INVALIDA - APP Esperada: 002.50f210310
+[REPROVADO] S/N - Digitado: 111-111-111 - Lido do PP: 527-725-506
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (9) foi digitado
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[REPROVADO] Firmware: 32411600           @ INVALIDO - Firmware Esperado: 31011100           @
+[REPROVADO] Spec ABECS: 2.20 INVALIDA - Spec ABECS Esperada: 2.12
+[REPROVADO] APP: 003.00 260225 INVALIDA - APP Esperada: 002.50f210310
+[REPROVADO] S/N - Digitado: 111-111-111 - Lido do PP: 275-003-531
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[REPROVADO] Firmware: 32411600           @ INVALIDO - Firmware Esperado: 31011100           @
+[REPROVADO] Spec ABECS: 2.20 INVALIDA - Spec ABECS Esperada: 2.12
+[REPROVADO] APP: 003.00 260225 INVALIDA - APP Esperada: 002.50f210310
+[REPROVADO] S/N - Digitado: 11111111111 - Lido do PP: 275-003-531
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[REPROVADO] Firmware: 32411600           @ INVALIDO - Firmware Esperado: 31011100           @
+[REPROVADO] Spec ABECS: 2.20 INVALIDA - Spec ABECS Esperada: 2.12
+[REPROVADO] APP: 003.00 260225 INVALIDA - APP Esperada: 002.50f210310
+[REPROVADO] S/N - Digitado: 11111111111 - Lido do PP: 275-003-531
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[REPROVADO] Firmware: 32411600           @ INVALIDO - Firmware Esperado: 31011100           @
+[REPROVADO] Spec ABECS: 2.20 INVALIDA - Spec ABECS Esperada: 2.12
+[REPROVADO] APP: 003.00 260225 INVALIDA - APP Esperada: 002.50f210310
+[REPROVADO] S/N - Digitado: 11111111111 - Lido do PP: 275-003-531
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!

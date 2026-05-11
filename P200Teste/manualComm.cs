@@ -25,10 +25,18 @@ namespace XMLData
             SEND = 1,
             RECV = 2
         }
+        public enum protocolTypes
+        {
+            NONE = 0,
+            SYN = 1,
+            STX = 2
+        }
 
         private byte gWay = (byte)communicationWay.NONE;
 
         SerialPort sp = new SerialPort();
+
+        private byte gProtocolUsed = (byte)protocolTypes.SYN;
 
         public testWindow()
         {
@@ -260,9 +268,16 @@ namespace XMLData
 
             if (!noProtocol())
             {
-                ushort usCRC = crcCalc(writeBuff, iCount);
-                writeBuff[iCount++] = (byte)(usCRC / 0x100);
-                writeBuff[iCount++] = (byte)(usCRC % 0x100);
+                if (gProtocolUsed == (byte)protocolTypes.STX)
+                {
+                    writeBuff[iCount++] = lrcByte(writeBuff, iCount);
+                }
+                else
+                {
+                    ushort usCRC = crcCalc(writeBuff, iCount);
+                    writeBuff[iCount++] = (byte)(usCRC / 0x100);
+                    writeBuff[iCount++] = (byte)(usCRC % 0x100);
+                }
             }
 
             try
@@ -284,7 +299,7 @@ namespace XMLData
 
                 try
                 {
-                    iRead = sp.Read(readBuff, 0, 256);
+                    iRead = sp.Read(readBuff, 0, 2048);
                 }
                 catch (System.Exception /*ex*/)
                 {
@@ -299,10 +314,30 @@ namespace XMLData
 
                     response = "";
 
+                    bool bStart = true;
+
                     for (i = 0; i < iRead; i++)
                     {
-                        if (readBuff[i] == 0x06 || readBuff[i] == 0x16) continue;
-                        if (readBuff[i] == 0x17) break;
+                        if (bStart && readBuff[i] == 0x06) continue;
+                        bStart = false;
+
+                        if (gProtocolUsed == (byte)protocolTypes.SYN)
+                        {
+                            if (readBuff[i] == 0x16) continue;
+                            if (readBuff[i] == 0x17) break;
+                        }
+                        else
+                        {
+                            if (readBuff[i] == 0x02 || readBuff[i] == 0x04 || readBuff[i] == 0x06) continue;
+                            if (readBuff[i] == 0x03) break;
+                        }
+
+                        // Cleans DC3
+                        if (readBuff[i] == 0x13)
+                        {
+                            i++;
+                            readBuff[i] -= 0x20;
+                        }
 
                         if (response.Length >= 9 && bNewABECS)
                         {
@@ -346,7 +381,6 @@ namespace XMLData
             }
             return false;
         }
-
         private void button1_Click(object sender, EventArgs e)
         {
             String command, response, responseDsp;
@@ -354,6 +388,11 @@ namespace XMLData
             var time = DateTime.Now;
             char chDispTest;
             PPVersion PPVerObj = new PPVersion();
+            PPKeys PPKeysObj = new PPKeys();
+            String strMKTDESP = "0000000000000000000000000000000000000000000000000000000000000000";
+            String strMKTDESD = "0000000000000000000000000000000000000000000000000000000000000000";
+            String strDKPTTDESP = "0000000000000000000000000000000000000000000000000000000000000000";
+            String strDKPTTDESD = "0000000000000000000000000000000000000000000000000000000000000000";
 
             this.KeyPreview = true;
 
@@ -377,14 +416,14 @@ namespace XMLData
 
             if (response.Equals("OPN000"))
             {
-                textBox1.Text += "\r\n[APROVADO] PIN-Pad connectado";
-                LogFile.WriteLine("[APROVADO] PIN - Pad connectado");
+                textBox1.Text += "\r\n[APROVADO] PIN-Pad conectado";
+                LogFile.WriteLine("[APROVADO] PIN-Pad conectado");
             }
             else
             {
                 success = false;
                 textBox1.Text += "\r\n[REPROVADO] PIN-Pad não conectado (NOK)";
-                LogFile.WriteLine("[REPROVADO] PIN - Pad não conectado(NOK)");
+                LogFile.WriteLine("[REPROVADO] PIN-Pad não conectado(NOK)");
             }
 
             // ======================================================
@@ -521,6 +560,12 @@ namespace XMLData
             SNForm.textBox1.Text = "";
             SNForm.ShowDialog();
 
+            if (!SNForm.textBox1.Text.Contains("-") && SNForm.textBox1.Text.Length == 9)
+            {
+                string aux = SNForm.textBox1.Text.Substring(0, 3) + "-" + SNForm.textBox1.Text.Substring(3, 3) + "-" + SNForm.textBox1.Text.Substring(6, 3);
+                SNForm.textBox1.Text = aux;
+            }
+
             if (SNForm.textBox1.Text.Equals(response.Substring(89, 11)))
             {
                 textBox1.Text += "\r\n[APROVADO] S/N: " + response.Substring(89, 11);
@@ -534,10 +579,173 @@ namespace XMLData
             }
 
             // ======================================================
+            // PIN-PAD KEYS
+            // ======================================================
+
+            command = "DSP032Checando Chaves.   Aguarde...   ";
+            responseDsp = send_receive(command, 5);
+            if (bTreatTimeout(responseDsp)) return;
+
+            label1.Text = "Checando Chaves. Aguarde...";
+            this.Refresh();
+
+            command = "GIX";
+            response = send_receive(command, 5);
+            if (bTreatTimeout(response)) return;
+
+            if (response.Substring(0, 6).Equals("GIX000"))
+            {
+                int iOffset = 0;
+
+                for (int j = 0; j < 2; j++)
+                {
+                    int iSize = Convert.ToInt32(response.Substring(6 + iOffset, 3));
+
+                    for (int i = 0; i < iSize; i++)
+                    {
+                        //textBox1.Text += "[" + i + "," + Convert.ToString(response[9 + i], 16) + "]";
+
+                        if (response[9 + iOffset + i] == '\x80')
+                        {
+                            switch (response[9 + iOffset + i + 1])
+                            {
+                                case '\x32':
+                                    //textBox1.Text += "\r\n[PP_MKTDESP]=";
+                                    strMKTDESP = response.Substring(9 + iOffset + i + 4, 64);
+                                    //textBox1.Text += strMKTDESP;
+                                    break;
+                                case '\x33':
+                                    //textBox1.Text += "\r\n[PP_MKTDESD]=";
+                                    strMKTDESD = response.Substring(9 + iOffset + i + 4, 64);
+                                    //textBox1.Text += strMKTDESD;
+                                    break;
+                                case '\x35':
+                                    //textBox1.Text += "\r\n[PP_DKPTTDESP]=";
+                                    strDKPTTDESP = response.Substring(9 + iOffset + i + 4, 64);
+                                    //textBox1.Text += strDKPTTDESP;
+                                    break;
+                                case '\x36':
+                                    //textBox1.Text += "\r\n[PP_DKPTTDESD]=";
+                                    strDKPTTDESD = response.Substring(9 + iOffset + i + 4, 64);
+                                    //textBox1.Text += strDKPTTDESD;
+                                    break;
+                                default:
+                                    break;
+                            }
+                        }
+                    }
+                    iOffset = 3 + iSize;
+                }
+            }
+
+            // ======================================================
+            // Verificar Chaves Esperadas
+            // ======================================================
+            PPKeysObj.readConfig();
+
+            if (PPKeysObj.keysCount > 0)
+            {
+                for (int iKey = 0; iKey < PPKeysObj.keysCount; iKey++)
+                {
+                    int keyType = 0;
+                    bool bKeyFound = false;
+
+                    if (PPKeysObj.KeyType[iKey].CompareTo("MS-DES PIN") == 0)
+                        keyType = 0;
+                    else if (PPKeysObj.KeyType[iKey].CompareTo("MS-DES DADOS") == 0)
+                        keyType = 1;
+                    else if (PPKeysObj.KeyType[iKey].CompareTo("MS-3DES PIN") == 0)
+                        keyType = 2;
+                    else if (PPKeysObj.KeyType[iKey].CompareTo("MS-3DES DADOS") == 0)
+                        keyType = 3;
+                    else if (PPKeysObj.KeyType[iKey].CompareTo("DUKPT-3DES PIN") == 0)
+                        keyType = 4;
+                    else if (PPKeysObj.KeyType[iKey].CompareTo("DUKPT-3DES DADOS") == 0)
+                        keyType = 5;
+
+                    switch (keyType)
+                    {
+                        case 0:
+                        case 1:
+                            // Checar chave DES de PIN ou dados
+                            gProtocolUsed = (byte)protocolTypes.STX;
+                            command = "04#" + PPKeysObj.Slot[iKey].ToString("D3");
+                            response = send_receive(command, 5);
+                            gProtocolUsed = (byte)protocolTypes.SYN;
+                            if (response.Length >= 3 && response.Substring(0, 3).Equals("04F")) bKeyFound = true;
+                            Thread.Sleep(500);
+                            break;
+                        case 2:
+                            if (strMKTDESP[PPKeysObj.Slot[iKey]] == '1') bKeyFound = true;
+                            break;
+                        case 3:
+                            if (strMKTDESD[PPKeysObj.Slot[iKey]] == '1') bKeyFound = true;
+                            break;
+                        case 4:
+                            if (strDKPTTDESP[PPKeysObj.Slot[iKey]] == '1') bKeyFound = true;
+                            break;
+                        case 5:
+                            if (strDKPTTDESD[PPKeysObj.Slot[iKey]] == '1') bKeyFound = true;
+                            break;
+                        default:
+                            break;
+                    }
+
+                    string strKsiStat = "";
+
+                    if (keyType == 4 || keyType == 5)   // DUKPT key
+                    {
+                        if (PPKeysObj.Ksi[iKey].Length > 0) // Ksi defined
+                        {
+                            strKsiStat = ", KSI=" + PPKeysObj.Ksi[iKey];
+
+                            //command = string.Format("GDU0033{0,2}", PPKeysObj.Slot[iKey]);
+                            command = "GIX006@00@01@00@02@" + (keyType == 4 ? "91" : "92") + "@" + PPKeysObj.Slot[iKey].ToString("X2");
+                            response = send_receive(command, 5);
+                            if (bTreatTimeout(response)) return;
+
+                            if (response.Length >= 9 && response.Substring(0, 9).Equals("GIX000014"))
+                            {
+                                string strKsiRead = response.Substring(22, 2) + response.Substring(25, 2) + response.Substring(28, 2) + response.Substring(31, 2) + response.Substring(34, 2);
+
+                                if (!strKsiRead.ToUpper().Equals(PPKeysObj.Ksi[iKey].ToUpper()))
+                                {
+                                    bKeyFound = false;
+                                }
+                            }
+                            else
+                            {   // Could not get the KSI
+                                bKeyFound = false;
+                            }
+                        }
+                    }
+
+                    if (bKeyFound)
+                    {
+                        textBox1.Text += "\r\n[APROVADO] Chave de criptografia " + PPKeysObj.Alias[iKey].ToString() + strKsiStat + " encontrada!";
+                        LogFile.WriteLine("[APROVADO] Chave de criptografia " + PPKeysObj.Alias[iKey].ToString() + strKsiStat + " encontrada!");
+                    }
+                    else
+                    {
+                        success = false;
+                        textBox1.Text += "\r\n[REPROVADO] Chave de criptografia " + PPKeysObj.Alias[iKey].ToString() + strKsiStat + " NÃO encontrada!";
+                        LogFile.WriteLine("[REPROVADO] Chave de criptografia " + PPKeysObj.Alias[iKey].ToString() + strKsiStat + " NÃO encontrada!");
+                    }
+                }
+            }
+            else
+            {
+                textBox1.Text += "\r\n[APROVADO] Nenhuma chave de criptografia esperada!";
+                LogFile.WriteLine("[APROVADO] Nenhuma chave de criptografia esperada!");
+            }
+
+            // ======================================================
             // Teclas 1 a 0 + ENTER
             // ======================================================
             label1.Text = "Digite 1234567890 e ENTER no PIN-Pad";
             this.Refresh();
+
+            cleanSerial();
 
             //               12345678901234561234567890123456
             command = "GCD016@00@0E@00@01@0A@00@0D@00@01@0A@00@0B@00@02@00@09";
@@ -864,6 +1072,29 @@ namespace XMLData
             }
         }
 
+        private void cleanSerial()
+        {
+            int iRead;
+
+            if (portOpenned)
+            {
+                try
+                {
+                    iRead = sp.Read(readBuff, 0, 256);
+                }
+                catch (System.Exception /*ex*/)
+                {
+                    //textBox1.Text += "\r\n" + ex.Message;
+                    return;
+                }
+
+                if (iRead > 0)
+                {
+                    displayComm((byte)communicationWay.RECV, readBuff, iRead);
+                }
+            }
+        }
+
         private void displayComm (byte way, byte[] commBuff, int iLen)
         {
 	        int i;
@@ -934,12 +1165,24 @@ namespace XMLData
 
         private byte protStart()
         {
-            return 0x16;  // SYN/ETB
+            switch (gProtocolUsed)
+            {
+                case (byte)protocolTypes.STX:
+                    return 0x02;  // STX/ETX
+                default:
+                    return 0x16;  // SYN/ETB
+            }
         }
 
         private byte protEnd()
         {
-            return 0x17;  // SYN/ETB
+            switch (gProtocolUsed)
+            {
+                case (byte)protocolTypes.STX:
+                    return 0x03;  // STX/ETX
+                default:
+                    return 0x17;  // SYN/ETB
+            }
         }
 
         private bool noProtocol()

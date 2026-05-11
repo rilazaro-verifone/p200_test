@@ -37,3 +37,24 @@ C:\Bitbucket\p200_test\P200Teste\obj\Debug\P200Teste.csproj.CoreCompileInputs.ca
 C:\Bitbucket\p200_test\P200Teste\obj\Debug\P200Teste.exe
 C:\Bitbucket\p200_test\P200Teste\obj\Debug\P200Teste.pdb
 C:\Bitbucket\p200_test\P200Teste\obj\Debug\P200Teste.csproj.AssemblyReference.cache
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\XMLData.About.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\XMLData.ABECS_BCCommand.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\XMLData.ABECS_BCCreation.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\XMLData.ABECS_BCInit.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\XMLData.InitCreation.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\XMLData.keysExpected.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\XMLData.mainFrm.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\XMLData.uartConfigForm.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\XMLData.testWindow.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\XMLData.newNameForm.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\XMLData.openNameForm.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\XMLData.PPVerConfig.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\P200Teste.Properties.Resources.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\XMLData.SN.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\P200Teste.csproj.GenerateResource.cache
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\P200Teste.csproj.CoreCompileInputs.cache
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\bin\Debug\P200Teste.exe.config
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\bin\Debug\P200Teste.exe
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\bin\Debug\P200Teste.pdb
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\P200Teste.exe
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Debug\P200Teste.pdb

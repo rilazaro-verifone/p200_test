@@ -1,0 +1,134 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table1">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" type="xs:string" minOccurs="0" />
+                <xs:element name="KeyType" type="xs:string" minOccurs="0" />
+                <xs:element name="Slot" type="xs:string" minOccurs="0" />
+                <xs:element name="Ksi" type="xs:string" minOccurs="0" />
+                <xs:element name="Alias" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Table1>
+    <Id>1</Id>
+    <KeyType>MS-3DES PIN</KeyType>
+    <Slot>1</Slot>
+    <Ksi />
+    <Alias>MSPIN01</Alias>
+  </Table1>
+  <Table1>
+    <Id>2</Id>
+    <KeyType>MS-3DES PIN</KeyType>
+    <Slot>8</Slot>
+    <Ksi />
+    <Alias>MSPIN08</Alias>
+  </Table1>
+  <Table1>
+    <Id>3</Id>
+    <KeyType>MS-3DES PIN</KeyType>
+    <Slot>16</Slot>
+    <Ksi />
+    <Alias>MSPIN16</Alias>
+  </Table1>
+  <Table1>
+    <Id>4</Id>
+    <KeyType>MS-3DES DADOS</KeyType>
+    <Slot>0</Slot>
+    <Ksi />
+    <Alias>MSDAT00</Alias>
+  </Table1>
+  <Table1>
+    <Id>5</Id>
+    <KeyType>MS-3DES DADOS</KeyType>
+    <Slot>1</Slot>
+    <Ksi />
+    <Alias>MSDAT01</Alias>
+  </Table1>
+  <Table1>
+    <Id>6</Id>
+    <KeyType>MS-3DES DADOS</KeyType>
+    <Slot>17</Slot>
+    <Ksi />
+    <Alias>MSDAT17</Alias>
+  </Table1>
+  <Table1>
+    <Id>7</Id>
+    <KeyType>DUKPT-3DES PIN</KeyType>
+    <Slot>0</Slot>
+    <Ksi>FFFFF43210</Ksi>
+    <Alias>DKPIN00</Alias>
+  </Table1>
+  <Table1>
+    <Id>8</Id>
+    <KeyType>DUKPT-3DES PIN</KeyType>
+    <Slot>1</Slot>
+    <Ksi>FFFFF15000</Ksi>
+    <Alias>DKPIN01</Alias>
+  </Table1>
+  <Table1>
+    <Id>9</Id>
+    <KeyType>DUKPT-3DES PIN</KeyType>
+    <Slot>2</Slot>
+    <Ksi>FFFFF35000</Ksi>
+    <Alias>DKPIN02</Alias>
+  </Table1>
+  <Table1>
+    <Id>10</Id>
+    <KeyType>DUKPT-3DES DADOS</KeyType>
+    <Slot>1</Slot>
+    <Ksi>FFFFF24400</Ksi>
+    <Alias>DKDAT01</Alias>
+  </Table1>
+  <Table1>
+    <Id>11</Id>
+    <KeyType>DUKPT-3DES DADOS</KeyType>
+    <Slot>3</Slot>
+    <Ksi>FFFFF44400</Ksi>
+    <Alias>DKDAT03</Alias>
+  </Table1>
+  <Table1>
+    <Id>12</Id>
+    <KeyType>DUKPT-3DES DADOS</KeyType>
+    <Slot>20</Slot>
+    <Ksi>FFFFF64402</Ksi>
+    <Alias>DKDAT20</Alias>
+  </Table1>
+  <Table1>
+    <Id>13</Id>
+    <KeyType>MS-DES PIN</KeyType>
+    <Slot>0</Slot>
+    <Ksi />
+    <Alias>MSDES00</Alias>
+  </Table1>
+  <Table1>
+    <Id>14</Id>
+    <KeyType>MS-DES DADOS</KeyType>
+    <Slot>1</Slot>
+    <Ksi />
+    <Alias>MSDES01</Alias>
+  </Table1>
+  <Table1>
+    <Id>15</Id>
+    <KeyType>MS-DES PIN</KeyType>
+    <Slot>10</Slot>
+    <Ksi />
+    <Alias>MSDES10</Alias>
+  </Table1>
+  <Table1>
+    <Id>16</Id>
+    <KeyType>MS-DES DADOS</KeyType>
+    <Slot>20</Slot>
+    <Ksi />
+    <Alias>MSDES20</Alias>
+  </Table1>
+</NewDataSet>

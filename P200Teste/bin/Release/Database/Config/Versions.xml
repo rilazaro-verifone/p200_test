@@ -36,4 +36,12 @@
     <EspecABECS>2.12</EspecABECS>
     <VersaoApp>002.57 211020</VersaoApp>
   </Table>
+  <Table>
+    <Id>3</Id>
+    <Fabricante>VERIFONE            </Fabricante>
+    <Modelo>P200;256MB         C</Modelo>
+    <Firmware>31345700           @</Firmware>
+    <EspecABECS>2.12</EspecABECS>
+    <VersaoApp>002.62 251210</VersaoApp>
+  </Table>
 </Versions>

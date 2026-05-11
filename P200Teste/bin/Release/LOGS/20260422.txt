@@ -1,0 +1,165 @@
+VERIFONE P200 TESTE
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31345700           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.62 251210
+[APROVADO] S/N: 527-725-506
+[REPROVADO] 1234567890 e ENTER não digitados
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31345700           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.62 251210
+[APROVADO] S/N: 527-725-506
+[REPROVADO] 1234567890 e ENTER não digitados
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31345700           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.62 251210
+[APROVADO] S/N: 527-725-506
+[REPROVADO] 1234567890 e ENTER não digitados
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31345700           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.62 251210
+[APROVADO] S/N: 527-725-506
+[REPROVADO] 1234567890 e ENTER não digitados
+[REPROVADO] TIMEOUT de comunicação
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31345700           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.62 251210
+[APROVADO] S/N: 527-725-506
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (5) foi digitado
+[APROVADO] Cartão CT inserido
+[APROVADO] Cartão CT removido
+[APROVADO] Cartão Magnético lido
+[APROVADO] Cartão CTLS aproximado
+PIN-Pad APROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31345700           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.62 251210
+[APROVADO] S/N: 527-725-506
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (6) foi digitado
+[APROVADO] Cartão CT inserido
+[APROVADO] Cartão CT removido
+[APROVADO] Cartão Magnético lido
+[APROVADO] Cartão CTLS aproximado
+PIN-Pad APROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31345700           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.62 251210
+[APROVADO] S/N: 527-725-506
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (9) foi digitado
+[APROVADO] Cartão CT inserido
+[APROVADO] Cartão CT removido
+[APROVADO] Cartão Magnético lido
+[APROVADO] Cartão CTLS aproximado
+PIN-Pad APROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31345700           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.62 251210
+[APROVADO] S/N: 527-725-506
+[APROVADO] Chave de criptografia DKPIN02, KSI=FFFFF35000 encontrada!
+[APROVADO] Chave de criptografia DKPIN01, KSI=FFFFF15000 encontrada!
+[APROVADO] Chave de criptografia MSDES10 encontrada!
+[APROVADO] Chave de criptografia MSDES20 encontrada!
+[APROVADO] Chave de criptografia MSDES00 encontrada!
+[APROVADO] Chave de criptografia MSDES01 encontrada!
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[REPROVADO] Número digitado: () - apresentado no PP: (3)
+[APROVADO] Cartão CT inserido
+[APROVADO] Cartão CT removido
+[APROVADO] Cartão Magnético lido
+[APROVADO] Cartão CTLS aproximado
+PIN-Pad REPROVADO!
+============================================================
+[APROVADO] PIN - Pad connectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31345700           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.62 251210
+[APROVADO] S/N: 527-725-506
+[APROVADO] Chave de criptografia DKPIN02, KSI=FFFFF35000 encontrada!
+[APROVADO] Chave de criptografia DKPIN01, KSI=FFFFF15000 encontrada!
+[APROVADO] Chave de criptografia MSDES10 encontrada!
+[APROVADO] Chave de criptografia MSDES20 encontrada!
+[APROVADO] Chave de criptografia MSDES00 encontrada!
+[APROVADO] Chave de criptografia MSDES01 encontrada!
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (3) foi digitado
+[APROVADO] Cartão CT inserido
+[APROVADO] Cartão CT removido
+[APROVADO] Cartão Magnético lido
+[APROVADO] Cartão CTLS aproximado
+PIN-Pad APROVADO!
+============================================================
+[APROVADO] PIN-Pad conectado
+[APROVADO] Fabricante: VERIFONE            
+[APROVADO] Modelo: P200;256MB         C
+[APROVADO] Firmware: 31345700           @
+[APROVADO] Spec ABECS: 2.12
+[APROVADO] APP: 002.62 251210
+[APROVADO] S/N: 527-725-506
+[APROVADO] Chave de criptografia DKPIN02, KSI=FFFFF35000 encontrada!
+[APROVADO] Chave de criptografia DKPIN01, KSI=FFFFF15000 encontrada!
+[APROVADO] Chave de criptografia MSDES10 encontrada!
+[APROVADO] Chave de criptografia MSDES20 encontrada!
+[APROVADO] Chave de criptografia MSDES00 encontrada!
+[APROVADO] Chave de criptografia MSDES01 encontrada!
+[APROVADO] 1234567890 e ENTER digitados
+[APROVADO] BACKSPACE pressionado
+[APROVADO] CANCEL pressionado
+[APROVADO] Número apresentado (6) foi digitado
+[APROVADO] Cartão CT inserido
+[APROVADO] Cartão CT removido
+[APROVADO] Cartão Magnético lido
+[APROVADO] Cartão CTLS aproximado
+PIN-Pad APROVADO!

@@ -37,3 +37,68 @@ C:\Bitbucket\p200_test\P200Teste\obj\Release\P200Teste.csproj.GenerateResource.c
 C:\Bitbucket\p200_test\P200Teste\obj\Release\P200Teste.csproj.CoreCompileInputs.cache
 C:\Bitbucket\p200_test\P200Teste\obj\Release\P200Teste.exe
 C:\Bitbucket\p200_test\P200Teste\obj\Release\P200Teste.pdb
+C:\Bitbucket\p200_test\P200Teste\obj\Release\P200Teste.csproj.AssemblyReference.cache
+C:\Work\Verifone\p200_test\P200Teste\bin\Release\P200Teste.exe.config
+C:\Work\Verifone\p200_test\P200Teste\bin\Release\P200Teste.exe
+C:\Work\Verifone\p200_test\P200Teste\bin\Release\P200Teste.pdb
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\P200Teste.csproj.AssemblyReference.cache
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\P200Teste.csproj.SuggestedBindingRedirects.cache
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\XMLData.About.resources
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\XMLData.ABECS_BCCommand.resources
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\XMLData.ABECS_BCCreation.resources
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\XMLData.ABECS_BCInit.resources
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\XMLData.InitCreation.resources
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\XMLData.mainFrm.resources
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\XMLData.uartConfigForm.resources
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\XMLData.testWindow.resources
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\XMLData.newNameForm.resources
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\XMLData.openNameForm.resources
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\XMLData.PPVerConfig.resources
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\P200Teste.Properties.Resources.resources
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\XMLData.SN.resources
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\P200Teste.csproj.GenerateResource.cache
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\P200Teste.csproj.CoreCompileInputs.cache
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\P200Teste.exe
+C:\Work\Verifone\p200_test\P200Teste\obj\Release\P200Teste.pdb
+E:\Verifone\Bitbucket\p200_test\P200Teste\bin\Release\P200Teste.exe.config
+E:\Verifone\Bitbucket\p200_test\P200Teste\bin\Release\P200Teste.exe
+E:\Verifone\Bitbucket\p200_test\P200Teste\bin\Release\P200Teste.pdb
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\P200Teste.csproj.AssemblyReference.cache
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.About.resources
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.ABECS_BCCommand.resources
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.ABECS_BCCreation.resources
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.ABECS_BCInit.resources
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.InitCreation.resources
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.mainFrm.resources
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.uartConfigForm.resources
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.testWindow.resources
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.newNameForm.resources
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.openNameForm.resources
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.PPVerConfig.resources
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\P200Teste.Properties.Resources.resources
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\XMLData.SN.resources
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\P200Teste.csproj.GenerateResource.cache
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\P200Teste.csproj.CoreCompileInputs.cache
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\P200Teste.exe
+E:\Verifone\Bitbucket\p200_test\P200Teste\obj\Release\P200Teste.pdb
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\bin\Release\P200Teste.exe.config
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\bin\Release\P200Teste.exe
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\bin\Release\P200Teste.pdb
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\XMLData.About.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\XMLData.ABECS_BCCommand.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\XMLData.ABECS_BCCreation.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\XMLData.ABECS_BCInit.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\XMLData.InitCreation.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\XMLData.mainFrm.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\XMLData.uartConfigForm.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\XMLData.testWindow.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\XMLData.newNameForm.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\XMLData.openNameForm.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\XMLData.PPVerConfig.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\P200Teste.Properties.Resources.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\XMLData.SN.resources
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\P200Teste.csproj.GenerateResource.cache
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\P200Teste.csproj.CoreCompileInputs.cache
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\P200Teste.exe
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\P200Teste.pdb
+E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\obj\Release\XMLData.keysExpected.resources

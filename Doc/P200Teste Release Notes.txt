@@ -20,3 +20,8 @@ v1.0.0.4 - 20240524
 v1.0.1.0 - 20250508
 - Suporte à configuração de múltiplas versões esperadas no P200.
 
+v1.0.2.0 - 20260422
+- Suporte à configuração e checagem de chaves de criptografia.
+- S/N do P200 passou a ser aceito sem a digitação dos caracteres '-', 
+  sendo necessários apenas os 9 dígitos.
+

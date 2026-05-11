@@ -14,6 +14,6 @@
     <StartWorkingDirectory>C:\Bitbucket\p200_test\P200Teste\bin\Release\</StartWorkingDirectory>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
-    <StartWorkingDirectory>C:\Bitbucket\p200_test\P200Teste\bin\Debug\</StartWorkingDirectory>
+    <StartWorkingDirectory>E:\Verifone\My Projects\CSharp\P200Teste\P200Teste\bin\Debug\</StartWorkingDirectory>
   </PropertyGroup>
 </Project>

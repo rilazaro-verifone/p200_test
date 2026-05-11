@@ -8,6 +8,7 @@ namespace XMLData
     {
         public const string ConfigFileName = "UARTConfig.xml";
         public const string PPVersionName = "Versions.xml";
+        public const string PPKeysName = "Keys.xml";
         public const string ManCmdFileName = "manualCommands.xml";
         public const string CommandIDsFileName = "CommandIDs.xml";
         public const string FieldsFileName = "Fields.xml";
